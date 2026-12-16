@@ -1,8 +1,8 @@
 # SINTH TAG
 ### Intelligent Digital Discovery
 
-**Versão:** 0.1.0  
-**Status:** Fundação e primeira versão pública em desenvolvimento  
+**Versão:** 0.2.0  
+**Status:** Primeira versão estática implementada; publicação aguardando validação do GitHub Pages  
 **Nicho:** Ferramentas digitais, softwares, aplicativos e plataformas de IA  
 **Infraestrutura inicial:** GitHub Pages e arquivos JSON  
 **Inteligência artificial:** ChatGPT como apoio de pesquisa, curadoria e classificação
@@ -188,10 +188,10 @@ Exemplo ilustrativo:
 - [x] Criar pesquisa, categorias e filtros.
 - [x] Criar fichas de ferramentas.
 - [x] Criar página de Política de Privacidade.
-- [ ] Validar publicação no GitHub Pages.
+- [ ] Confirmar primeiro deploy no GitHub Pages (workflow incluído; habilitação/configuração ainda precisa ser confirmada).
 
 ### Fase 3 — Catálogo e qualidade
-- [ ] Ampliar catálogo com fontes verificadas.
+- [ ] Revisar manualmente cada registro e marcar estado de verificação.
 - [ ] Validar estrutura JSON automaticamente.
 - [ ] Adicionar verificação periódica de links.
 - [ ] Melhorar comparação e acessibilidade.
@@ -226,11 +226,15 @@ Antes de adicionar analytics, publicidade, formulários, cookies não essenciais
 - Não há credenciais, senhas ou dados privados no repositório.
 - Alterações relevantes são documentadas no CHANGELOG.
 
-## 12. Notas de atualização
+## 12. Estado da implementação
+
+A primeira interface pública já inclui pesquisa textual, filtros por categoria, ordenação, fichas resumidas e links oficiais. O catálogo inicial contém registros demonstrativos com estado editorial `pending`; eles ainda precisam de conferência manual antes de serem marcados como verificados. A Política de Privacidade está disponível em `privacy.html`. O workflow de GitHub Pages foi adicionado, mas a publicação efetiva ainda precisa ser confirmada em Actions e Settings → Pages.
+
+## 13. Notas de atualização
 
 As alterações relevantes devem ser registradas em [`CHANGELOG.md`](CHANGELOG.md), incluindo data, versão, arquivos alterados, testes e pendências.
 
-## 13. Identidade
+## 14. Identidade
 
 **SINTH TAG — Find the right digital tool.**
 
